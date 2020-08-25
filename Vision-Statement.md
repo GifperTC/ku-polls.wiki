@@ -6,5 +6,4 @@ It also allows everyone to see the results of a poll or survey.
 
 ***
 
-### Go back to Homepage
-> [[Home]]
+> Go back to [[Home]]
