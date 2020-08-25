@@ -24,5 +24,4 @@
 
 ***
 
-### Go back to Homepage
-> [[Home]]
+> Go back to [[Home]]
