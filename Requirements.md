@@ -10,9 +10,9 @@
 
 5. User can modify their own choice within the polling period.Every user can see poll/survey results.
 
-6. The poll/survey shouldn't be visible before the opening date.
+6. The poll/survey _**shouldn't**_ be visible before the opening date.
 
-7. After the closing date, the poll/survey shouldn't allow voting or modifying an existing vote.  
+7. After the closing date, the poll/survey _**shouldn't**_ allow voting or modifying an existing vote.  
 
 ***
 
