@@ -1,12 +1,12 @@
 # Requirements
 
-1. User can conduct their own poll/survey.
+1. User can conduct their own polls/surveys.
 
-2. User can specify range time for the poll/survey.
+2. User can specify range time for the polls/surveys.
 
-3. User can view a list of the available polls.
+3. User can view a list of the available polls/surveys.
 
-4. Every user can see poll/survey results.
+4. Every user can see polls/surveys results.
 
 5. User can view their own choice within the polling period.
 
