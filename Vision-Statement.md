@@ -5,4 +5,4 @@ For the KU community who want to conduct surveys and polls open to the community
 It also allows everyone to see the results of a poll or survey.
 
 
-> [Go back to Homepage](../../Home)
+> [[Home]]
