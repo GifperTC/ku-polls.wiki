@@ -1,26 +1,18 @@
 # Requirements
 
+1. User can conduct their own poll/survey.
 
+2. User can specify range time for the poll/survey.
 
-1. User can view a list of the available polls.
+3. User can view a list of the available polls.
 
-2. User can view their own choice within the polling period.
+4. User can view their own choice within the polling period.
 
-3. User can modify their own choice within the polling period.
+5. User can modify their own choice within the polling period.Every user can see poll/survey results.
 
-4. Every user can see poll/survey results.
+6. The poll/survey shouldn't be visible before the opening date.
 
-5. The poll/survey shouldn't be visible before the opening date.
-
-6. User can conduct their own poll/survey.
-
-7. 
-
-8. 
-9.
-
-10.
-
+7. After the closing date, the poll/survey shouldn't allow voting or modifying an existing vote.  
 
 ***
 
