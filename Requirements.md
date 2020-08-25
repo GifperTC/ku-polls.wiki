@@ -1,6 +1,6 @@
 # Requirements
 
-> [[Home]]
+
 
 1. User can view a list of the available polls.
 
@@ -17,7 +17,11 @@
 7. 
 
 8. 
-
 9.
 
 10.
+
+
+***
+
+> [[Home]]
