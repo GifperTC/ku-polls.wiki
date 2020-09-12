@@ -18,7 +18,7 @@ Functional poll app that can perform all Features mention below and the poll has
 6. Iteration branch merged with master and push to Github.
 
 ## Retrospective
-* Tips for making tests cases for poll app
+* Tips for making tests cases for poll app >> 
 
 
 > Go back to [[Home]]
