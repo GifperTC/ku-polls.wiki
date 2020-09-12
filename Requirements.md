@@ -16,6 +16,5 @@
 
 8. After the closing date, the poll/survey _**shouldn't**_ allow voting or modifying an existing vote.
 
-***
 
 > Go back to [[Home]]
