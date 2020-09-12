@@ -1,6 +1,9 @@
 # KU polls Project Wiki
 
-* [[Vision Statement]]   
-* [[Requirements]]
+Wiki home page for KU polls project 
+***
+[[Vision Statement]]   
+[[Requirements]]
+Project Iteration Plan
 * [[Iteration 1 Plan]]
 
