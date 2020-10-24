@@ -15,7 +15,4 @@ Well-layout poll page with ending date for the poll question and navigation link
 4. URLs and links navigate correctly
 5. Iteration 2 branch merged with master and push to Github.
 
-## Retrospective
-...
-
 > Go back to [[Home]]
